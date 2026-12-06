@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="222" viewBox="0 0 880 222" role="img" aria-labelledby="title desc">
+  <title id="title">Mahdi Abdulkadir — Software Engineer</title>
+  <desc id="desc">Custom dark navy banner with a blue circuit-inspired motif and typography.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0d1829"/><stop offset="1" stop-color="#111f36"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8aafd6" stroke-opacity=".07"/></pattern>
+    <linearGradient id="accent"><stop stop-color="#54a6ff"/><stop offset="1" stop-color="#61e0cf"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="878" height="220" rx="16" fill="url(#bg)" stroke="#334965"/>
+  <rect x="1" y="1" width="878" height="220" rx="16" fill="url(#grid)"/>
+  <path d="M29 32v158" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="52" y="54" font-size="12" font-weight="600" letter-spacing="2.6" fill="#7fb9f8">HELLO, MY FRIENDO.</text>
+    <text x="49" y="105" font-size="40" font-weight="700" fill="#f0f6fc">Mahdi Abdulkadir</text>
+    <text x="52" y="137" font-size="19" font-weight="500" fill="#a8c7eb">Software Engineer  /  Web &amp; Mobile</text>
+    <text x="52" y="178" font-size="14" fill="#a0afc4">Building useful products. Engineering for the real world.</text>
+  </g>
+  <g fill="none" stroke="#477da9" stroke-width="1.4" opacity=".8">
+    <path d="M630 32v32h40l22 22h27M848 64h-46l-22 22h-30M630 190v-30h40l22-22h27M848 160h-46l-22-22h-30"/>
+    <path d="M741 32v28M741 162v28M612 112h66M804 112h49" stroke-dasharray="4 5"/>
+    <rect x="680" y="62" width="122" height="100" rx="14" stroke="#355775"/>
+    <rect x="690" y="72" width="102" height="80" rx="10" fill="#14283f" stroke="#5796c3"/>
+  </g>
+  <g fill="#69dbd2"><circle cx="630" cy="32" r="3"/><circle cx="848" cy="64" r="3"/><circle cx="630" cy="190" r="3"/><circle cx="848" cy="160" r="3"/><circle cx="741" cy="32" r="2.5"/><circle cx="741" cy="190" r="2.5"/></g>
+  <g fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M719 100l-13 12 13 12M764 100l13 12-13 12M749 94l-15 36"/></g>
+</svg>
