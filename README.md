@@ -33,6 +33,8 @@ Qoondeeye helps people understand where their money goes by turning supported mo
 | Telecom bundle purchasing | Payment reconciliation and fulfillment workflows |
 | Administration and operations | Web dashboards, monitoring and automation |
 
+**Engineering priorities:** on-device transaction parsing, user-controlled analytics, and payment reconciliation designed to handle delayed or duplicate payment messages.
+
 **Built with:** React Native · Expo · TypeScript · Next.js · Supabase · PostgreSQL
 
 <p>
